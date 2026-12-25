@@ -281,6 +281,29 @@ $: stack(
 ).clip(1).attack(0.2).release(0.4).fx("duck")
 ```
 
+## Auto filter (slow sweep, like Ableton's)
+
+Built-in `.lpf()` is sampled once per note, so on a long loop it jumps at each retrigger. For a smooth sweep, send the sound to a rack entry with an EQ and automate its frequency with `.set()`.
+
+```js
+rack({
+  vinyl: [vst("MEqualizer", { eQ1Enable1: "On", eQ1Type1: "LowPass", eQ1Frequency1: 500, eQ1Q1: 1.4 }), "master"],
+})
+$: s("fg_crackle").slow(2).clip(1).fx("vinyl")
+
+// 1 minute = 24 bars at setcps(0.4): bars = seconds * cps
+$: arrange(
+  [24, silence.set("vinyl", { eQ1Frequency1: saw.range(500, 1000).slow(24) })],
+  [16, silence.set("vinyl", { eQ1Frequency1: 1000 })]   // hold until the song loops
+)
+```
+
+- `.slow()` on the `saw` must equal the section length in bars. Sections add up to the song length.
+- `eQ1Type1`: `"LowPass"` opens upward, `"HighPass"` thins the sound. `eQ1Q1` adds resonance.
+- Remove any `.hpf()` above the sweep's start frequency, or the sound goes silent.
+- 500→1000 Hz is gentle. 500→4000 Hz is an obvious opening.
+- Works the same for synths: put the EQ after the instrument in its chain.
+
 ## Chords under a vocal
 
 No melody; open voicings (middle note up an octave, sevenths on top, inversions) rolled as in "Human piano", a different voicing every 4 bars, small answering note at each phrase end.
