@@ -1,0 +1,2372 @@
+{
+  "scannedAt": "2026-12-25",
+  "root": "D:\\Ableton - original\\Samples\\Splice\\presets\\Serum",
+  "count": 394,
+  "packs": 122,
+  "presets": [
+    {
+      "pack": "AHEE's Area 51",
+      "file": "REESE - 2050 Reese.fxp",
+      "rel": "AHEE's Area 51\\REESE - 2050 Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "AHEE's Area 51",
+      "file": "REESE - Hollow Style.fxp",
+      "rel": "AHEE's Area 51\\REESE - Hollow Style.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Alien Weaponry Trap & Riddim",
+      "file": "BS Talking reese 1.fxp",
+      "rel": "Alien Weaponry Trap & Riddim\\BS Talking reese 1.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Alien Weaponry Trap & Riddim",
+      "file": "BS Ultimate Phaser Reese 2.fxp",
+      "rel": "Alien Weaponry Trap & Riddim\\BS Ultimate Phaser Reese 2.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Ambient & Atmospheric Patches",
+      "file": "PD - HalfLife.fxp",
+      "rel": "Ambient & Atmospheric Patches\\PD - HalfLife.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Ambient Glitch",
+      "file": "SM_AG_Synth_Mellow.fxp",
+      "rel": "Ambient Glitch\\SM_AG_Synth_Mellow.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Ambient Keys",
+      "file": "ARP Sodapop.fxp",
+      "rel": "Ambient Keys\\ARP Sodapop.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Ambient Keys",
+      "file": "BS Fatty.fxp",
+      "rel": "Ambient Keys\\BS Fatty.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Ambient Keys",
+      "file": "PD Ethereal.fxp",
+      "rel": "Ambient Keys\\PD Ethereal.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Ambient Meditations with Laraaji",
+      "file": "bass_muladhara.fxp",
+      "rel": "Ambient Meditations with Laraaji\\bass_muladhara.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Ambient Panoramas 2",
+      "file": "PAD_Choir.fxp",
+      "rel": "Ambient Panoramas 2\\PAD_Choir.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Anthology for Serum",
+      "file": "ARP_140_M_Pad_Ambiant_Lonely.fxp",
+      "rel": "Anthology for Serum\\ARP_140_M_Pad_Ambiant_Lonely.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_808_deep_low.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_808_deep_low.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_BA_big_bed_bass.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_BA_big_bed_bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_BA_what_is_this.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_BA_what_is_this.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_PD_sky_horizon.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_PD_sky_horizon.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_PD_voxypad.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_PD_voxypad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Aoki Sounds Preset Pack",
+      "file": "AOKI_serum_PL_marimba.fxp",
+      "rel": "Aoki Sounds Preset Pack\\AOKI_serum_PL_marimba.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "ARCANDO Vocal Future Pop 2",
+      "file": "ARCANDO_kit4_loop_melody_synth_pluck_virtual_piano_Serum.fxp",
+      "rel": "ARCANDO Vocal Future Pop 2\\ARCANDO_kit4_loop_melody_synth_pluck_virtual_piano_Serum.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Architekt presents Ammunition Vol. 2",
+      "file": "BIG REESE.fxp",
+      "rel": "Architekt presents Ammunition Vol. 2\\BIG REESE.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "ARTFX - Vintage Synths Vol.1 for Xfer Serum",
+      "file": "LD Sine Pluck [ARTFX].fxp",
+      "rel": "ARTFX - Vintage Synths Vol.1 for Xfer Serum\\LD Sine Pluck [ARTFX].fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Bass House",
+      "file": "FF_BH_Pad_Padded_Room.fxp",
+      "rel": "Bass House\\FF_BH_Pad_Padded_Room.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Beats From The Bass Ship by Ahee",
+      "file": "BASS - Lo Reese.fxp",
+      "rel": "Beats From The Bass Ship by Ahee\\BASS - Lo Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Biomorphic for Serum",
+      "file": "PD - Warm Ambience.fxp",
+      "rel": "Biomorphic for Serum\\PD - Warm Ambience.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Breathtaking Future Bass by Elliot Berger",
+      "file": "ARP - Sine Arp.fxp",
+      "rel": "Breathtaking Future Bass by Elliot Berger\\ARP - Sine Arp.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Breathtaking Future Bass by Elliot Berger",
+      "file": "BASS - 803.fxp",
+      "rel": "Breathtaking Future Bass by Elliot Berger\\BASS - 803.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Breathtaking Future Bass by Elliot Berger",
+      "file": "BASS - Phat Sub 2.fxp",
+      "rel": "Breathtaking Future Bass by Elliot Berger\\BASS - Phat Sub 2.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Cloudtronica Serum Presets",
+      "file": "serum_cloudtronica_pad_sweet_spirit.fxp",
+      "rel": "Cloudtronica Serum Presets\\serum_cloudtronica_pad_sweet_spirit.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Dark Pop",
+      "file": "SM_DKP_keys_instinct.fxp",
+      "rel": "Dark Pop\\SM_DKP_keys_instinct.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Downtempo & Chill",
+      "file": "pad_burial.fxp",
+      "rel": "Downtempo & Chill\\pad_burial.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Downtempo & Chill",
+      "file": "pad_cello.fxp",
+      "rel": "Downtempo & Chill\\pad_cello.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Downtempo & Chill",
+      "file": "pad_sleep.fxp",
+      "rel": "Downtempo & Chill\\pad_sleep.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Dreamgaze",
+      "file": "SO_GA_Pad_Elixir.fxp",
+      "rel": "Dreamgaze\\SO_GA_Pad_Elixir.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Dubstep Nightcrawlers",
+      "file": "dn_serum_midrangebass_010.fxp",
+      "rel": "Dubstep Nightcrawlers\\dn_serum_midrangebass_010.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Dubstep Nightcrawlers",
+      "file": "dn_serum_midrangebass_02.fxp",
+      "rel": "Dubstep Nightcrawlers\\dn_serum_midrangebass_02.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Dubstep Nightcrawlers",
+      "file": "dn_serum_midrangebass_03.fxp",
+      "rel": "Dubstep Nightcrawlers\\dn_serum_midrangebass_03.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Dubstep Nightcrawlers",
+      "file": "dn_serum_midrangebass_08.fxp",
+      "rel": "Dubstep Nightcrawlers\\dn_serum_midrangebass_08.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Dubstep Nightcrawlers",
+      "file": "dn_serum_midrangebass_09.fxp",
+      "rel": "Dubstep Nightcrawlers\\dn_serum_midrangebass_09.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Dusty Gems Lofi Serum",
+      "file": "pad_nutmeg.fxp",
+      "rel": "Dusty Gems Lofi Serum\\pad_nutmeg.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Ember",
+      "file": "audioimperia_ember_serum_atmos_combo.fxp",
+      "rel": "Ember\\audioimperia_ember_serum_atmos_combo.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Fabian Mazur - Rave Pack",
+      "file": "BS_london_90 [ELIXIR].fxp",
+      "rel": "Fabian Mazur - Rave Pack\\BS_london_90 [ELIXIR].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Bass_Boyo.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Bass_Boyo.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Bass_Criminal.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Bass_Criminal.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Lead_Spacey.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Lead_Spacey.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Pluck_Glisten here.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Pluck_Glisten here.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Synth_Can of Worms.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Synth_Can of Worms.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Flashback 88 - Retro Serum Presets",
+      "file": "Synth_Police.fxp",
+      "rel": "Flashback 88 - Retro Serum Presets\\Synth_Police.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Fusion Vocal Pop",
+      "file": "FVP_kit4_break_reece_bass_serum.fxp",
+      "rel": "Fusion Vocal Pop\\FVP_kit4_break_reece_bass_serum.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future Bass Serum Presets by Singular Sounds",
+      "file": "BA - Dillon Francis Underwood.fxp",
+      "rel": "Future Bass Serum Presets by Singular Sounds\\BA - Dillon Francis Underwood.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future Bass Serum Presets by Singular Sounds",
+      "file": "BA - Flume Reece.fxp",
+      "rel": "Future Bass Serum Presets by Singular Sounds\\BA - Flume Reece.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future Classical",
+      "file": "0021 Pad Your Typical Travis Scott Pad.fxp",
+      "rel": "Future Classical\\0021 Pad Your Typical Travis Scott Pad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Future Garage & Chillstep - Dusk",
+      "file": "BOS_DFG_Keys_Warm_Notes.fxp",
+      "rel": "Future Garage & Chillstep - Dusk\\BOS_DFG_Keys_Warm_Notes.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Future Garage & Chillstep - Dusk",
+      "file": "BOS_DFG_Pad_Etherium.fxp",
+      "rel": "Future Garage & Chillstep - Dusk\\BOS_DFG_Pad_Etherium.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Future Garage & Chillstep - Dusk",
+      "file": "BOS_DFG_Pad_Frost.fxp",
+      "rel": "Future Garage & Chillstep - Dusk\\BOS_DFG_Pad_Frost.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Future Groove",
+      "file": "fg_serum_bass_darkreese.fxp",
+      "rel": "Future Groove\\fg_serum_bass_darkreese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future House & Deep House Sounds",
+      "file": "Bass - Solid FM .fxp",
+      "rel": "Future House & Deep House Sounds\\Bass - Solid FM .fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future Music Vol. 1 for Serum",
+      "file": "PLUCK - Candy Pluck.fxp",
+      "rel": "Future Music Vol. 1 for Serum\\PLUCK - Candy Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Bass_SupaPhat.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Bass_SupaPhat.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Lead_Elephant.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Lead_Elephant.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Lead_Ra.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Lead_Ra.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Lead_RetroWarmChords.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Lead_RetroWarmChords.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Lead_ThousandNights.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Lead_ThousandNights.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pad_EternalSunshine.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pad_EternalSunshine.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pad_MagneticTape.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pad_MagneticTape.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pluck_Domain.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pluck_Domain.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pluck_Linear.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pluck_Linear.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pluck_Rusty.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pluck_Rusty.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pluck_Stardust.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pluck_Stardust.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Pop Essentials",
+      "file": "FSS_FPE_Pluck_Zellige.fxp",
+      "rel": "Future Pop Essentials\\FSS_FPE_Pluck_Zellige.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Future Soul Patches",
+      "file": "SM_FSP_Pad_MellowSoul.fxp",
+      "rel": "Future Soul Patches\\SM_FSP_Pad_MellowSoul.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Gaia",
+      "file": "audioimperia_gaia_serum_pad_spirits.fxp",
+      "rel": "Gaia\\audioimperia_gaia_serum_pad_spirits.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Gaia",
+      "file": "audioimperia_gaia_serum_pad_tribe.fxp",
+      "rel": "Gaia\\audioimperia_gaia_serum_pad_tribe.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Goth Patches",
+      "file": "shs_goth_pad_choir_Umbra.fxp",
+      "rel": "Goth Patches\\shs_goth_pad_choir_Umbra.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Haze",
+      "file": "ARP_Epic_1.fxp",
+      "rel": "Haze\\ARP_Epic_1.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Haze",
+      "file": "ARP_Various_6.fxp",
+      "rel": "Haze\\ARP_Various_6.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Iconic XXXL - Chart Topping Trap",
+      "file": "ICONICXXXL_serum_pad_astronomical.fxp",
+      "rel": "Iconic XXXL - Chart Topping Trap\\ICONICXXXL_serum_pad_astronomical.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Iconic XXXL - Chart Topping Trap",
+      "file": "ICONICXXXL_serum_pad_harmonice.fxp",
+      "rel": "Iconic XXXL - Chart Topping Trap\\ICONICXXXL_serum_pad_harmonice.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Innovative Hip-Hop & Trap 2",
+      "file": "Pluck - Simple Pluck.fxp",
+      "rel": "Innovative Hip-Hop & Trap 2\\Pluck - Simple Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "KARRA for Serum",
+      "file": "KARRA_serum_lead_whistle_02.fxp",
+      "rel": "KARRA for Serum\\KARRA_serum_lead_whistle_02.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "KARRA for Serum",
+      "file": "KARRA_serum_pad_psychadellic.fxp",
+      "rel": "KARRA for Serum\\KARRA_serum_pad_psychadellic.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "808 Destruction [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\808 Destruction [KARRA].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "808 Guides [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\808 Guides [KARRA].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "ARP Battlecry [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\ARP Battlecry [KARRA].fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "ARP Fairy [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\ARP Fairy [KARRA].fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "ARP Hourglass [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\ARP Hourglass [KARRA].fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "BA Cinema [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\BA Cinema [KARRA].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "FX Chemtrail [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\FX Chemtrail [KARRA].fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "PD Darkness [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\PD Darkness [KARRA].fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "KARRA for Serum Vol. 2",
+      "file": "PD Vice [KARRA].fxp",
+      "rel": "KARRA for Serum Vol. 2\\PD Vice [KARRA].fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Leviathan 3",
+      "file": "ARP - Soft Pleasure.fxp",
+      "rel": "Leviathan 3\\ARP - Soft Pleasure.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Leyenda - Psytrance",
+      "file": "BS Moving Reese.fxp",
+      "rel": "Leyenda - Psytrance\\BS Moving Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_arp_toatoms.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_arp_toatoms.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_atmos_holyhour.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_atmos_holyhour.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_atmos_thisisnotair.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_atmos_thisisnotair.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_bass_deepbreath.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_bass_deepbreath.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_bass_maestro.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_bass_maestro.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_fx_down1.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_fx_down1.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_pad_future.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_pad_future.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Lunar",
+      "file": "audioimperia_lunar_serum_pad_notinlove.fxp",
+      "rel": "Lunar\\audioimperia_lunar_serum_pad_notinlove.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Lush Dancehall feat. Patexx",
+      "file": "SO_LD_serum_pad_supersaw.fxp",
+      "rel": "Lush Dancehall feat. Patexx\\SO_LD_serum_pad_supersaw.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Mainroom Serum Patches",
+      "file": "PLUCK - Square Pluck.fxp",
+      "rel": "Mainroom Serum Patches\\PLUCK - Square Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Matte Noise - Kaleidoscope Vibes",
+      "file": "PAD_14-warm_shine.fxp",
+      "rel": "Matte Noise - Kaleidoscope Vibes\\PAD_14-warm_shine.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Matte Noise - Outrun Ep. 3",
+      "file": "outrun_ep3_serum_pluck_electric.fxp",
+      "rel": "Matte Noise - Outrun Ep. 3\\outrun_ep3_serum_pluck_electric.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Matte Noise - Outrun Ep. 3",
+      "file": "outrun_ep3_serum_pluck_yoko.fxp",
+      "rel": "Matte Noise - Outrun Ep. 3\\outrun_ep3_serum_pluck_yoko.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "BASS_04_dawn_sub.fxp",
+      "rel": "matteXnoise - Retro Future\\BASS_04_dawn_sub.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "BASS_06_tunnel walk.fxp",
+      "rel": "matteXnoise - Retro Future\\BASS_06_tunnel walk.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "KEY_02_analog_twilight.fxp",
+      "rel": "matteXnoise - Retro Future\\KEY_02_analog_twilight.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "PAD_03_dreamer.fxp",
+      "rel": "matteXnoise - Retro Future\\PAD_03_dreamer.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "PAD_15_silent blade.fxp",
+      "rel": "matteXnoise - Retro Future\\PAD_15_silent blade.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "matteXnoise - Retro Future",
+      "file": "PLUCK_03_flow_in.fxp",
+      "rel": "matteXnoise - Retro Future\\PLUCK_03_flow_in.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Max Braiman Serum Essentials",
+      "file": "ARP - Faster.fxp",
+      "rel": "Max Braiman Serum Essentials\\ARP - Faster.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Melodic Deep House",
+      "file": "DS_MDH_synth_pad_road.fxp",
+      "rel": "Melodic Deep House\\DS_MDH_synth_pad_road.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Miami Coast",
+      "file": "gogoi_miami_pad_macro.fxp",
+      "rel": "Miami Coast\\gogoi_miami_pad_macro.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Mike Hawkins Presets for Serum",
+      "file": "AR ActionJackson [Mike Hawkins].fxp",
+      "rel": "Mike Hawkins Presets for Serum\\AR ActionJackson [Mike Hawkins].fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Mike Hawkins Presets for Serum",
+      "file": "LD Zoopersaw [Mike Hawkins].fxp",
+      "rel": "Mike Hawkins Presets for Serum\\LD Zoopersaw [Mike Hawkins].fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Multiplier - Future Bass Wobbles and Leads",
+      "file": "WobbleBass_Splice_Multiplier_Dark.fxp",
+      "rel": "Multiplier - Future Bass Wobbles and Leads\\WobbleBass_Splice_Multiplier_Dark.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Nasko Next Gen Preset Pack",
+      "file": "BS Glitch 01 [NASKO].fxp",
+      "rel": "Nasko Next Gen Preset Pack\\BS Glitch 01 [NASKO].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Nasko Next Gen Preset Pack",
+      "file": "BS Glitch 03 [NASKO].fxp",
+      "rel": "Nasko Next Gen Preset Pack\\BS Glitch 03 [NASKO].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Nasko Next Gen Preset Pack",
+      "file": "PD Quantum [NASKO].fxp",
+      "rel": "Nasko Next Gen Preset Pack\\PD Quantum [NASKO].fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Neo Electronica - Serum Wave Presets",
+      "file": "Bass - Amp Reese.fxp",
+      "rel": "Neo Electronica - Serum Wave Presets\\Bass - Amp Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Neo Electronica - Serum Wave Presets",
+      "file": "Bass - Hybrid Square Reese.fxp",
+      "rel": "Neo Electronica - Serum Wave Presets\\Bass - Hybrid Square Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Neo Electronica - Serum Wave Presets",
+      "file": "Bass - Skinhead Reese.fxp",
+      "rel": "Neo Electronica - Serum Wave Presets\\Bass - Skinhead Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Neo Electronica - Serum Wave Presets",
+      "file": "Pluck - Resampled Tape Pluck.fxp",
+      "rel": "Neo Electronica - Serum Wave Presets\\Pluck - Resampled Tape Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Neo Electronica - Serum Wave Presets",
+      "file": "Pluck - Synth String Pluck.fxp",
+      "rel": "Neo Electronica - Serum Wave Presets\\Pluck - Synth String Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Arnold.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Arnold.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Beefing.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Beefing.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_In_the_Night.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_In_the_Night.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Midnight_Hour.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Midnight_Hour.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Porta_Potty.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Porta_Potty.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Rib_Breaker.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Rib_Breaker.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Rib_Punch.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Rib_Punch.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Bass_Undercurrent.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Bass_Undercurrent.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_808_Me.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_808_Me.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_BIRDS_OF_A_FEATHER.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_BIRDS_OF_A_FEATHER.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Creekulele.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Creekulele.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Cricket_Lullaby.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Cricket_Lullaby.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Cucumber_Keys.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Cucumber_Keys.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Falling_Snow.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Falling_Snow.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Fuzzy_Memories.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Fuzzy_Memories.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Grandpa_s_Daydream.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Grandpa_s_Daydream.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Guitar_Organ.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Guitar_Organ.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Life_Glow.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Life_Glow.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Mall_Crush.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Mall_Crush.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Noisy_FM.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Noisy_FM.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Single_Tear.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Single_Tear.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_Temple.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_Temple.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_What_If.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_What_If.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Keys_You_Look_Lonely.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Keys_You_Look_Lonely.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_All_Is_Right.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_All_Is_Right.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Analogue_Tech.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Analogue_Tech.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Captain_Kirk.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Captain_Kirk.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Cello_Trumpet.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Cello_Trumpet.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Chomper.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Chomper.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_DiscoBall_png.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_DiscoBall_png.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Field_of_Dreams.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Field_of_Dreams.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Glitz___Glamour.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Glitz___Glamour.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Heartware.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Heartware.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Intercom.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Intercom.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Mother_We_Share.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Mother_We_Share.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Pews.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Pews.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Shattered_Heart.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Shattered_Heart.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Shoegazer.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Shoegazer.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Witch_Hunt.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Witch_Hunt.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Lead_Wompy.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Lead_Wompy.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Absolutely_Goated.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Absolutely_Goated.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Brokenness.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Brokenness.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Cello_Vocal.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Cello_Vocal.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Cinematica.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Cinematica.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Cosmic_Gravel.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Cosmic_Gravel.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Countryside_on_Fire.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Countryside_on_Fire.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Glacial_Glitters.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Glacial_Glitters.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Piercing_Airways.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Piercing_Airways.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Quantum_Strings.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Quantum_Strings.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Rings_of_Saturn.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Rings_of_Saturn.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "NEST Acoustics Serum Presets Vol. 1",
+      "file": "WW_NA_Synth_Pad_Through_the_Ringer.fxp",
+      "rel": "NEST Acoustics Serum Presets Vol. 1\\WW_NA_Synth_Pad_Through_the_Ringer.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "odd server, an sv1 moment",
+      "file": "MO_SV2_KY_Warmine_Sine.fxp",
+      "rel": "odd server, an sv1 moment\\MO_SV2_KY_Warmine_Sine.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Oliver Power Tools Sample Pack II",
+      "file": "BA_punchy_&_thicc [Oliver].fxp",
+      "rel": "Oliver Power Tools Sample Pack II\\BA_punchy_&_thicc [Oliver].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Oliver Power Tools Sample Pack II",
+      "file": "BA_tough_rhythm [Oliver].fxp",
+      "rel": "Oliver Power Tools Sample Pack II\\BA_tough_rhythm [Oliver].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Overdrive - Serum Outrun Patches",
+      "file": "nw_sor_pad_warm digital.fxp",
+      "rel": "Overdrive - Serum Outrun Patches\\nw_sor_pad_warm digital.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_bass_cho.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_bass_cho.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_bass_div.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_bass_div.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_bass_fil.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_bass_fil.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_bass_jac.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_bass_jac.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_bass_qua.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_bass_qua.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_key_dyna.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_key_dyna.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_key_mark.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_key_mark.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_key_to_t.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_key_to_t.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_lead_flu.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_lead_flu.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_pad_cook.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_pad_cook.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_pad_warp.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_pad_warp.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Prismatic Glo-Fi",
+      "file": "prismatic_glo-fi_serum_synth_child.fxp",
+      "rel": "Prismatic Glo-Fi\\prismatic_glo-fi_serum_synth_child.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Reborn for Serum",
+      "file": "UN_RB_arp_95_Dream_mellow.fxp",
+      "rel": "Reborn for Serum\\UN_RB_arp_95_Dream_mellow.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Retro Synths - Serum Presets",
+      "file": "OS_RSP_SEQ - Demagorgon.fxp",
+      "rel": "Retro Synths - Serum Presets\\OS_RSP_SEQ - Demagorgon.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "ARP Strong Influence.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\ARP Strong Influence.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Acid Story.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Acid Story.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Bring Bass.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Bring Bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Classic Bass.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Classic Bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Forever Young.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Forever Young.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Power Play.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Power Play.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Raw Sound.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Raw Sound.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "BS Steel Nerve.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\BS Steel Nerve.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PD Beach House.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PD Beach House.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PD Mixed Feelings.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PD Mixed Feelings.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PD Retro Synth.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PD Retro Synth.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PD Simple Things.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PD Simple Things.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Diamond Rings.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Diamond Rings.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Settled In.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Settled In.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Stay Strong.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Stay Strong.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Sweet Temptation.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Sweet Temptation.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Synth Pop.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Synth Pop.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Training Grounds.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Training Grounds.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Retro Wave - Synthwave & 80s Retro",
+      "file": "PL Wide Saws.fxp",
+      "rel": "Retro Wave - Synthwave & 80s Retro\\PL Wide Saws.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Ryan K Serum Essentials",
+      "file": "PAD - LOW MOVING PAD.fxp",
+      "rel": "Ryan K Serum Essentials\\PAD - LOW MOVING PAD.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Saints - Vocal Trap",
+      "file": "BS - Reese.fxp",
+      "rel": "Saints - Vocal Trap\\BS - Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SeamlessR - Bass Muzik Serum Presets",
+      "file": "Reesey.fxp",
+      "rel": "SeamlessR - Bass Muzik Serum Presets\\Reesey.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Sentient Synths",
+      "file": "ARP Space Walk.fxp",
+      "rel": "Sentient Synths\\ARP Space Walk.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Serum Ambient Jungle",
+      "file": "TP_SAJ_Atmos_atlas.fxp",
+      "rel": "Serum Ambient Jungle\\TP_SAJ_Atmos_atlas.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Ambient Jungle",
+      "file": "TP_SAJ_Bass_harmonic_sub.fxp",
+      "rel": "Serum Ambient Jungle\\TP_SAJ_Bass_harmonic_sub.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Classic Keys",
+      "file": "SO_SCK_Keys_Electric_Piano_Melodic_EP.fxp",
+      "rel": "Serum Classic Keys\\SO_SCK_Keys_Electric_Piano_Melodic_EP.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Serum Classic Techstep DnB",
+      "file": "tp_tdnb_reese_hyper_reese.fxp",
+      "rel": "Serum Classic Techstep DnB\\tp_tdnb_reese_hyper_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Dancefloor DnB",
+      "file": "TSP_SDDB_pluck_timelapse.fxp",
+      "rel": "Serum Dancefloor DnB\\TSP_SDDB_pluck_timelapse.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Deep & Dub Techno Patches",
+      "file": "sm_ddt_pad_lush_and_warm.fxp",
+      "rel": "Serum Deep & Dub Techno Patches\\sm_ddt_pad_lush_and_warm.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Electronica Patches",
+      "file": "bass_reese.fxp",
+      "rel": "Serum Future Electronica Patches\\bass_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Electronica Patches",
+      "file": "lead_bigbrass.fxp",
+      "rel": "Serum Future Electronica Patches\\lead_bigbrass.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Electronica Patches",
+      "file": "pad_soulmod.fxp",
+      "rel": "Serum Future Electronica Patches\\pad_soulmod.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Electronica Patches",
+      "file": "pad_sweeper.fxp",
+      "rel": "Serum Future Electronica Patches\\pad_sweeper.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Eurodance Volume 1",
+      "file": "FSS_SFED1_Pluck_Blue.fxp",
+      "rel": "Serum Future Eurodance Volume 1\\FSS_SFED1_Pluck_Blue.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_arp_chord.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_arp_chord.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_botanical.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_botanical.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_dusty.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_dusty.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_fog.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_fog.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_garden_leave.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_garden_leave.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_gradient.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_gradient.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_light_murmur.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_light_murmur.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_singularity.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_singularity.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Atmos_spinner.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Atmos_spinner.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_808_chorus.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_808_chorus.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_alive.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_alive.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_big_reese.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_big_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_cavern.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_cavern.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_deep_reese.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_deep_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_jericho.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_jericho.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_keith_reese.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_keith_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_neurosis.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_neurosis.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_pitch.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_pitch.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_reese.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Bass_sidechain_saw.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Bass_sidechain_saw.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_finger_snap.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_finger_snap.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_hi_hat_closed.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_hi_hat_closed.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_kick_round.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_kick_round.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_lofi_rim.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_lofi_rim.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_resonant_snare.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_resonant_snare.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_rim.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_rim.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_strange_drip.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_strange_drip.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Drum_velo_filtered_clap.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Drum_velo_filtered_clap.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_FX_controllable_crackle.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_FX_controllable_crackle.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_FX_dirty_vinyl.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_FX_dirty_vinyl.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Keys_ambisonics.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Keys_ambisonics.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Keys_space_age.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Keys_space_age.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_air_flute.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_air_flute.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_dark_string.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_dark_string.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_karma.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_karma.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_lonely_whistle.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_lonely_whistle.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_ozric.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_ozric.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_quadrant.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_quadrant.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Lead_sorrow.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Lead_sorrow.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_borealis.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_borealis.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_breathe_easy.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_breathe_easy.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_choir.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_choir.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_descent.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_descent.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_jitter_orch.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_jitter_orch.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_misty_peaks.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_misty_peaks.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_monastery_ahh.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_monastery_ahh.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_morning_glory.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_morning_glory.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_ritual.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_ritual.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_strings.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_strings.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Pad_whispers.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Pad_whispers.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Perc_foley_lofi.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Perc_foley_lofi.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Future Garage",
+      "file": "TSP_SFG_Perc_foley_shaker.fxp",
+      "rel": "Serum Future Garage\\TSP_SFG_Perc_foley_shaker.fxp",
+      "role": "drum"
+    },
+    {
+      "pack": "Serum Indie Chill Patches",
+      "file": "SM101 - DRONE - Cycles.fxp",
+      "rel": "Serum Indie Chill Patches\\SM101 - DRONE - Cycles.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum Indie Chill Patches",
+      "file": "SM101 - DRONE - Transmitter.fxp",
+      "rel": "Serum Indie Chill Patches\\SM101 - DRONE - Transmitter.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum Kings",
+      "file": "PL PLUCK 001.fxp",
+      "rel": "Serum Kings\\PL PLUCK 001.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Liquid DnB",
+      "file": "tp_sldnb_real_emo_piano_pad.fxp",
+      "rel": "Serum Liquid DnB\\tp_sldnb_real_emo_piano_pad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Mainroom Dubstep",
+      "file": "tp_smd_edit_decepticon.fxp",
+      "rel": "Serum Mainroom Dubstep\\tp_smd_edit_decepticon.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum Melodic House Essentials Volume 1",
+      "file": "FSS_SMHEV1_Pad_F16.fxp",
+      "rel": "Serum Melodic House Essentials Volume 1\\FSS_SMHEV1_Pad_F16.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Melodic Techno Essentials Volume 2",
+      "file": "FSS_SMTEV2_Lead_Cloud.fxp",
+      "rel": "Serum Melodic Techno Essentials Volume 2\\FSS_SMTEV2_Lead_Cloud.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Melodic Techno Essentials Volume 4",
+      "file": "FSS_SMTEV4_Bass_Jumping.fxp",
+      "rel": "Serum Melodic Techno Essentials Volume 4\\FSS_SMTEV4_Bass_Jumping.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Melodic Techno Essentials Volume 4",
+      "file": "FSS_SMTEV4_Lead_Horizon.fxp",
+      "rel": "Serum Melodic Techno Essentials Volume 4\\FSS_SMTEV4_Lead_Horizon.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum Melodic Techno Essentials Volume 4",
+      "file": "FSS_SMTEV4_Pad_Producers.fxp",
+      "rel": "Serum Melodic Techno Essentials Volume 4\\FSS_SMTEV4_Pad_Producers.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Mutations",
+      "file": "tp_sm_bass_fuzz_pitch.fxp",
+      "rel": "Serum Mutations\\tp_sm_bass_fuzz_pitch.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Mutations",
+      "file": "tp_sm_bass_vomit.fxp",
+      "rel": "Serum Mutations\\tp_sm_bass_vomit.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Old Skool D&B",
+      "file": "tp_osdb_bass_all_night.fxp",
+      "rel": "Serum Old Skool D&B\\tp_osdb_bass_all_night.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Old Skool D&B",
+      "file": "tp_osdb_bass_code.fxp",
+      "rel": "Serum Old Skool D&B\\tp_osdb_bass_code.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Old Skool D&B",
+      "file": "tp_osdb_bass_renegade.fxp",
+      "rel": "Serum Old Skool D&B\\tp_osdb_bass_renegade.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Old Skool Dubstep",
+      "file": "tp_osd_bass_kill_reese.fxp",
+      "rel": "Serum Old Skool Dubstep\\tp_osd_bass_kill_reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Old Skool Dubstep",
+      "file": "tp_osd_bass_king.fxp",
+      "rel": "Serum Old Skool Dubstep\\tp_osd_bass_king.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum Trance Essentials Volume 1",
+      "file": "FSS_STEV1_PAD_Beyond.fxp",
+      "rel": "Serum Trance Essentials Volume 1\\FSS_STEV1_PAD_Beyond.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Serum Trance Essentials Volume 2",
+      "file": "PLUCK - Blue Pluck.fxp",
+      "rel": "Serum Trance Essentials Volume 2\\PLUCK - Blue Pluck.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Serum UK Garage & 2-Step",
+      "file": "tp_ukg_bass_deep.fxp",
+      "rel": "Serum UK Garage & 2-Step\\tp_ukg_bass_deep.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Garage & 2-Step",
+      "file": "tp_ukg_bass_hyper.fxp",
+      "rel": "Serum UK Garage & 2-Step\\tp_ukg_bass_hyper.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Garage & 2-Step",
+      "file": "tp_ukg_bass_placid.fxp",
+      "rel": "Serum UK Garage & 2-Step\\tp_ukg_bass_placid.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Garage & 2-Step Vol. 2",
+      "file": "TSP_SUKG2_Keys_electric_piano_rodeo.fxp",
+      "rel": "Serum UK Garage & 2-Step Vol. 2\\TSP_SUKG2_Keys_electric_piano_rodeo.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_attack.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_attack.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_chorus_bass.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_chorus_bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_deep.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_deep.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_modern_renegade.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_modern_renegade.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_mono-pow.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_mono-pow.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_sawtooth.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_sawtooth.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_bass_scud.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_bass_scud.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_fx_mangled_bell.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_fx_mangled_bell.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_keys_lofi_music_box.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_keys_lofi_music_box.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_real_harp.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_real_harp.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_real_lofi_horns.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_real_lofi_horns.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_real_saxy_theng.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_real_saxy_theng.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_stack_heavy_hand.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_stack_heavy_hand.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Serum UK Grime",
+      "file": "tp_sukg_stack_horn.fxp",
+      "rel": "Serum UK Grime\\tp_sukg_stack_horn.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Skit & Kareful Serum Wave Presets Vol. 3",
+      "file": "Arp - Skit - Strange .fxp",
+      "rel": "Skit & Kareful Serum Wave Presets Vol. 3\\Arp - Skit - Strange .fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Skit x Kareful - Serum Wave Presets",
+      "file": "Pad - Kareful - Heart Break Pad.fxp",
+      "rel": "Skit x Kareful - Serum Wave Presets\\Pad - Kareful - Heart Break Pad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "SM101 - Serum D&B Patches",
+      "file": "SUB BASS - 005.fxp",
+      "rel": "SM101 - Serum D&B Patches\\SUB BASS - 005.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SM101 - Serum Deep House Patches",
+      "file": "BASS - Garage.fxp",
+      "rel": "SM101 - Serum Deep House Patches\\BASS - Garage.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SM101 - Spire and Serum Electronica Patches",
+      "file": "PAD Real Strings.fxp",
+      "rel": "SM101 - Spire and Serum Electronica Patches\\PAD Real Strings.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "SM101 - Synthwave Patches",
+      "file": "BASS - Retro House.fxp",
+      "rel": "SM101 - Synthwave Patches\\BASS - Retro House.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SM101 - Synthwave Patches",
+      "file": "BASS - Retro Mono Bass.fxp",
+      "rel": "SM101 - Synthwave Patches\\BASS - Retro Mono Bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SM101 - Synthwave Patches",
+      "file": "BASS - Retro Prog.fxp",
+      "rel": "SM101 - Synthwave Patches\\BASS - Retro Prog.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "SM101 - Synthwave Patches",
+      "file": "LEAD - Blade Runner 2049.fxp",
+      "rel": "SM101 - Synthwave Patches\\LEAD - Blade Runner 2049.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "SM101 - Synthwave Patches",
+      "file": "PAD - Organic.fxp",
+      "rel": "SM101 - Synthwave Patches\\PAD - Organic.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Soul Trap Wonderland",
+      "file": "Dreamkey_serum.fxp",
+      "rel": "Soul Trap Wonderland\\Dreamkey_serum.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Stratosphere by Elliot Berger",
+      "file": "ARP - MINOR ARP 1.fxp",
+      "rel": "Stratosphere by Elliot Berger\\ARP - MINOR ARP 1.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Supernova 2 for Serum",
+      "file": "Supernova2_serum_pad_dark_pulsating_future.fxp",
+      "rel": "Supernova 2 for Serum\\Supernova2_serum_pad_dark_pulsating_future.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Supernova for Serum",
+      "file": "BS Blade.fxp",
+      "rel": "Supernova for Serum\\BS Blade.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Supernova for Serum",
+      "file": "PD Mono Atmos.fxp",
+      "rel": "Supernova for Serum\\PD Mono Atmos.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Synthwave 1",
+      "file": "KEY_12_vibe_nostalgia.fxp",
+      "rel": "Synthwave 1\\KEY_12_vibe_nostalgia.fxp",
+      "role": "keys"
+    },
+    {
+      "pack": "Tantrum Desire - Technique Essential",
+      "file": "BASS - SUB CRUSH.fxp",
+      "rel": "Tantrum Desire - Technique Essential\\BASS - SUB CRUSH.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "BA Birch.fxp",
+      "rel": "Tide - Serum Ambient Presets\\BA Birch.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "BA Landlock.fxp",
+      "rel": "Tide - Serum Ambient Presets\\BA Landlock.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "BA Slime.fxp",
+      "rel": "Tide - Serum Ambient Presets\\BA Slime.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "CHORD Haven.fxp",
+      "rel": "Tide - Serum Ambient Presets\\CHORD Haven.fxp",
+      "role": "chord"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "CHORD Twist [5th].fxp",
+      "rel": "Tide - Serum Ambient Presets\\CHORD Twist [5th].fxp",
+      "role": "chord"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "FX Chaos.fxp",
+      "rel": "Tide - Serum Ambient Presets\\FX Chaos.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "FX Cycle.fxp",
+      "rel": "Tide - Serum Ambient Presets\\FX Cycle.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "FX Western.fxp",
+      "rel": "Tide - Serum Ambient Presets\\FX Western.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "GATE Disown.fxp",
+      "rel": "Tide - Serum Ambient Presets\\GATE Disown.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "GATE Forte.fxp",
+      "rel": "Tide - Serum Ambient Presets\\GATE Forte.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "GATE Globe.fxp",
+      "rel": "Tide - Serum Ambient Presets\\GATE Globe.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "PD Ore.fxp",
+      "rel": "Tide - Serum Ambient Presets\\PD Ore.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "PD Twilight.fxp",
+      "rel": "Tide - Serum Ambient Presets\\PD Twilight.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Tide - Serum Ambient Presets",
+      "file": "SEQ Shallow [Kick].fxp",
+      "rel": "Tide - Serum Ambient Presets\\SEQ Shallow [Kick].fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Tisoki Sounds Vol. 2",
+      "file": "TISOKI_serum_bass_01.fxp",
+      "rel": "Tisoki Sounds Vol. 2\\TISOKI_serum_bass_01.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Tisoki Sounds Vol. 2",
+      "file": "TISOKI_serum_bass_03.fxp",
+      "rel": "Tisoki Sounds Vol. 2\\TISOKI_serum_bass_03.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Top Shelf Future Bass and Trap presets for Serum",
+      "file": "PD Express.fxp",
+      "rel": "Top Shelf Future Bass and Trap presets for Serum\\PD Express.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Tropical Vibes",
+      "file": "tropical_vibes_serum_synth_blin.fxp",
+      "rel": "Tropical Vibes\\tropical_vibes_serum_synth_blin.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Vaporwave for Serum",
+      "file": "Pad_12_lala.fxp",
+      "rel": "Vaporwave for Serum\\Pad_12_lala.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Vaski Serum Pack",
+      "file": "VSK_serum_pad_darkness.fxp",
+      "rel": "Vaski Serum Pack\\VSK_serum_pad_darkness.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Vellum - Bass Technology 2",
+      "file": "RKU_VLM_BS_Mate.fxp",
+      "rel": "Vellum - Bass Technology 2\\RKU_VLM_BS_Mate.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vellum - Bass Technology 2",
+      "file": "RKU_VLM_BS_Third Eye.fxp",
+      "rel": "Vellum - Bass Technology 2\\RKU_VLM_BS_Third Eye.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vellum - Bass Technology 2",
+      "file": "RKU_VLM_BS_Wallow.fxp",
+      "rel": "Vellum - Bass Technology 2\\RKU_VLM_BS_Wallow.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 1",
+      "file": "BS Bragging [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 1\\BS Bragging [VIRTUAL RIOT].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 1",
+      "file": "BS Future Riddim [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 1\\BS Future Riddim [VIRTUAL RIOT].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 1",
+      "file": "BS Riddim 2 [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 1\\BS Riddim 2 [VIRTUAL RIOT].fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 1",
+      "file": "FX Transformer [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 1\\FX Transformer [VIRTUAL RIOT].fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 2",
+      "file": "SYN Hover Chords [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 2\\SYN Hover Chords [VIRTUAL RIOT].fxp",
+      "role": "chord"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets 2",
+      "file": "SYN Raindrops [VIRTUAL RIOT].fxp",
+      "rel": "Virtual Riot Serum Presets 2\\SYN Raindrops [VIRTUAL RIOT].fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_arpeggio_hyperspace.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_arpeggio_hyperspace.fxp",
+      "role": "arp"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_b_section.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_b_section.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_bass_and_chord.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_bass_and_chord.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_buzzbass.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_buzzbass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_cinematic_impact_bass.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_cinematic_impact_bass.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_crush_yoy.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_crush_yoy.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_dog_fight.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_dog_fight.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_double_fisting.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_double_fisting.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_hotel_soap.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_hotel_soap.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_messy.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_messy.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_schwifty.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_schwifty.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_slimy_boy.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_slimy_boy.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_bass_virbato_hit.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_bass_virbato_hit.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_fx_water_drop.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_fx_water_drop.fxp",
+      "role": "fx"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_lead_big_room.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_lead_big_room.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_lead_rude_lead.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_lead_rude_lead.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_pad_unstable_noise_pad.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_pad_unstable_noise_pad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Virtual Riot Serum Presets for PRESET JUNKIES",
+      "file": "V_RIOT_serum_synth_in_memorium.fxp",
+      "rel": "Virtual Riot Serum Presets for PRESET JUNKIES\\V_RIOT_serum_synth_in_memorium.fxp",
+      "role": "synth"
+    },
+    {
+      "pack": "Vocal Deep House",
+      "file": "DS_VDH_Synth_Loop_Bass_Pluck_Extra_02_Serum.fxp",
+      "rel": "Vocal Deep House\\DS_VDH_Synth_Loop_Bass_Pluck_Extra_02_Serum.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vocal Future Bass 2",
+      "file": "VFB2_kit1_break_bass_synth_1_106_b_minor_1.fxp",
+      "rel": "Vocal Future Bass 2\\VFB2_kit1_break_bass_synth_1_106_b_minor_1.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vocal Future Pop",
+      "file": "VFP_kit3_break_bass_synth_serum.fxp",
+      "rel": "Vocal Future Pop\\VFP_kit3_break_bass_synth_serum.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vocal Future Pop",
+      "file": "VFP_kit3_drop_bass1_synth_serum.fxp",
+      "rel": "Vocal Future Pop\\VFP_kit3_drop_bass1_synth_serum.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Vocal Pop House",
+      "file": "DS_VPH_synth_chords_pad_beautiful_serum.fxp",
+      "rel": "Vocal Pop House\\DS_VPH_synth_chords_pad_beautiful_serum.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Vocal Pop Psy",
+      "file": "DS_VPP_synth_chords_wobble.fxp",
+      "rel": "Vocal Pop Psy\\DS_VPP_synth_chords_wobble.fxp",
+      "role": "chord"
+    },
+    {
+      "pack": "Vocal Pop Psy",
+      "file": "DS_VPP_synth_pad_you.fxp",
+      "rel": "Vocal Pop Psy\\DS_VPP_synth_pad_you.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Vocal Progressive Deep House 3",
+      "file": "DS_VPDH3_synth_lead_ethereal.fxp",
+      "rel": "Vocal Progressive Deep House 3\\DS_VPDH3_synth_lead_ethereal.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Vocal Progressive Deep House 3",
+      "file": "DS_VPDH3_synth_pluck_endless.fxp",
+      "rel": "Vocal Progressive Deep House 3\\DS_VPDH3_synth_pluck_endless.fxp",
+      "role": "lead"
+    },
+    {
+      "pack": "Wait For It",
+      "file": "PAD Creamy.fxp",
+      "rel": "Wait For It\\PAD Creamy.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Wait For It",
+      "file": "PAD Widdit.fxp",
+      "rel": "Wait For It\\PAD Widdit.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Weapons Of Choice Vol. 2",
+      "file": "PD - Old Drifting Pad.fxp",
+      "rel": "Weapons Of Choice Vol. 2\\PD - Old Drifting Pad.fxp",
+      "role": "pad"
+    },
+    {
+      "pack": "Westwood Sounds Vol 3 - Maha Quest",
+      "file": "BS - Dirty Reese.fxp",
+      "rel": "Westwood Sounds Vol 3 - Maha Quest\\BS - Dirty Reese.fxp",
+      "role": "bass"
+    },
+    {
+      "pack": "Westwood Sounds Vol 3 - Maha Quest",
+      "file": "BS - Understated Reese.fxp",
+      "rel": "Westwood Sounds Vol 3 - Maha Quest\\BS - Understated Reese.fxp",
+      "role": "bass"
+    }
+  ]
+}

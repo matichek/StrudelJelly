@@ -20,6 +20,17 @@ const VERSION = 1;
 const DELETED_TTL = 10 * 60 * 1000;
 const SAVE_DELAY = 2000;
 const SAVE_EVERY = 30000;
+// the host answers getState after reading every plugin's state; a plugin that never answers must not stall saves
+const STATE_TIMEOUT = 5000;
+
+const withTimeout = (promise, ms) =>
+  new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error(`timed out after ${ms} ms`)), ms);
+    promise.then(
+      (v) => (clearTimeout(t), resolve(v)),
+      (e) => (clearTimeout(t), reject(e)),
+    );
+  });
 
 const sigOf = (plugins) => plugins.map((p) => p.name).join('|');
 
@@ -45,7 +56,7 @@ class RackManager extends EventEmitter {
     this.saving = null;
     this.saveTimer = null;
     this.dirty = false;
-    setInterval(() => this.save().catch(() => {}), SAVE_EVERY).unref();
+    setInterval(() => this.saveQuiet(), SAVE_EVERY).unref();
     host.on('ready', () => this.spec && this.reapply());
     host.on('event', (m) => this.onHostEvent(m));
     host.on('quarantine', (c) => this.quarantine(c));
@@ -339,7 +350,12 @@ class RackManager extends EventEmitter {
   scheduleSave() {
     this.dirty = true;
     clearTimeout(this.saveTimer);
-    this.saveTimer = setTimeout(() => this.save().catch(() => {}), SAVE_DELAY);
+    this.saveTimer = setTimeout(() => this.saveQuiet(), SAVE_DELAY);
+  }
+
+  // a failed save is logged, not thrown: the next change or timer tries again
+  saveQuiet() {
+    this.save().catch((e) => console.warn('[vst] rack save failed:', e?.message || e));
   }
 
   save() {
@@ -349,8 +365,12 @@ class RackManager extends EventEmitter {
       let states = {};
       if (this.host.ready) {
         try {
-          states = (await this.host.request('getState', {})) || {};
-        } catch {}
+          states = (await withTimeout(this.host.request('getState', {}), STATE_TIMEOUT)) || {};
+        } catch (e) {
+          // keep what the file had for every slot rather than writing empty states over it
+          console.warn('[vst] rack getState failed, keeping saved states:', e?.message || e);
+          return;
+        }
       }
       const entries = {};
       const groups = [...(this.spec.entries || []).map((e) => [e.name, e.plugins]), ...(this.spec.inline || []).map((g) => [g.id, g.plugins])];
