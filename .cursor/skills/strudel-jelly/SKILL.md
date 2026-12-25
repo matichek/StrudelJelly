@@ -306,6 +306,8 @@ $: arrange(
 
 ## Chords under a vocal
 
+To create the vocal itself (lyrics, generation, key check, chops), use [jelly-vocals](../jelly-vocals/SKILL.md).
+
 No melody; open voicings (middle note up an octave, sevenths on top, inversions) rolled as in "Human piano", a different voicing every 4 bars, small answering note at each phrase end.
 
 ## Change knobs over time
