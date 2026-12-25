@@ -201,6 +201,90 @@ $: s("cp*2").fx([vst("Raum"), "master"])
 - Loops between entries are rejected
 - At most 7 distinct effect routes for built-in (superdough) sounds. Share routes (`fx("master")`) instead of unique chains per line
 
+## Song structure
+
+1 cycle = 1 bar. Use `arrange([bars, pattern], ...)` for sections and `silence` for a part that is out. Give every arranged part the same total (e.g. 40) so they stay aligned across the loop.
+
+```js
+$: arrange([16, piano], [24, silence]).s("kontakt8")   // piano drops out at bar 17
+$: arrange([16, silence], [8, lightDrums], [16, fullDrums])
+```
+
+Pad build ("subtle, then more"): silent → one note per bar → two notes → wide open chords (`[e3,b3,g4,d5]`), raising velocity and `.set("pad", { mainVol: ... })` (Serum 2) each step.
+
+## Drums from one-shots
+
+Pick from one pack or close relatives, copy into `samples\<prefix>_<role>\` (`fg_kick`, `fg_snare`, `fg_rim`, `fg_hat`, `fg_ohat`, `fg_perc`). Balance with `.gain()`.
+
+Future garage 2-step, 16 steps per bar:
+
+```js
+stack(
+  s("fg_kick ~ ~ ~ ~ ~ ~ ~ ~ ~ fg_kick ~ ~ ~ ~ ~").gain(0.9),
+  s("[~ fg_snare]*2").gain(0.6),                       // beats 2 and 4
+  s("[~ fg_hat]*4").gain(0.35).swingBy(1/6, 4),        // shuffle
+  s("~ ~ ~ fg_rim ~ ~ ~ ~ ~ fg_rim ~ ~ ~ ~ ~ ~").gain(0.22)  // ghost
+)
+```
+
+Vary the kick every other bar with `<[...] [...]>`. Bring in light drums first, then the full kit. Genre tempo is 130–140 BPM (`setcps(0.56)`); ask before changing an existing song's tempo.
+
+## EQ and master bus
+
+For rack synths, filter with an EQ plugin in the entry chain (built-in `.lpf()` / `.hpf()` shape superdough sounds). "Cut at 600 and above 9000" = high-pass 600, low-pass 9000. Say that a 600 Hz high-pass thins a pad.
+
+```js
+pad: [vst("Serum 2"), vst("MEqualizer", {
+  eQ1Enable1: "On", eQ1Type1: "HighPass", eQ1Frequency1: 600,
+  eQ2Enable2: "On", eQ2Type2: "LowPass", eQ2Frequency2: 9000,
+})],
+verb: [vst("ValhallaSupermassive_x64"), "master"],
+master: [
+  vst("MCompressor", { threshold: -14, attack: 30, release: 150 }),
+  vst("Limiter6-x64", { ceiling: -1 }),
+],
+```
+
+Every part must reach `master`: parts on `.fx("verb")` get there through verb's tail; dry synths and each dry drum line need `.fx("master")`. Do not put `.fx("master")` on a whole `stack()` whose lines already have their own `.fx()`.
+
+## Ducking (kick pushes the rest down)
+
+Jelly's audio engine has no sidechain input. A compressor on `master` is not a substitute: it turns the kick down too. Instead, send everything except drums through a `duck` entry and automate its volume in step with the kick.
+
+```js
+rack({
+  verb:   [vst("ValhallaSupermassive_x64"), "duck"],
+  duck:   [vst("MEqualizer", { gain: 0 }), "master"],
+  master: [vst("MCompressor"), vst("Limiter6-x64", { ceiling: -1 })],
+})
+
+// 16 steps per bar; this kick hits steps 0 and 10. gain is in dB.
+$: silence.set("duck", { gain: "-9 -5 -2 0 0 0 0 0 0 0 -9 -5 -2 0 0 0" })
+```
+
+- Through `duck`: piano, pad (via `verb`), bass, background (`.fx("duck")`). Kick, clap, hats go straight to `master` or their own reverb.
+- Depth: `-5 -3 -1` subtle, `-9 -5 -2` clear, `-14 -8 -3` strong.
+- The dips are written, not detected. Change the kick pattern → change the duck pattern, with the same `arrange` sections and `<>` alternation.
+- Explain this to the user if they ask for "compressor ducking" or "sidechain".
+
+## Rooms, hats, background
+
+- Short room for clap, separate from the long reverb: `room: [vst("Raum", { size: 25, decay: 0.7, predelay: 8, mix: 25 }), "master"]`, then `.fx("room")`.
+- Softer, wider hats: `.lpf(7000).pan(sine.range(0.2, 0.8).slow(3))`.
+- Foley and vinyl bed for the whole song: copy rain / crackle files into `samples\<name>\`, retrigger just before each file ends (`slow(n)`, `n` = floor(seconds / bar length)), and fade the seams:
+
+```js
+$: stack(
+  s("fg_rain").slow(12).gain(0.22),
+  s("fg_vinyl").slow(3).gain(0.25).pan(0.35),
+  s("fg_crackle").slow(2).gain(0.16).pan(0.65).hpf(800)
+).clip(1).attack(0.2).release(0.4).fx("duck")
+```
+
+## Chords under a vocal
+
+No melody; open voicings (middle note up an octave, sevenths on top, inversions) rolled as in "Human piano", a different voicing every 4 bars, small answering note at each phrase end.
+
 ## Change knobs over time
 
 ```js

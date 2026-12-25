@@ -8,7 +8,7 @@ import { initDocs } from './docs/index.js';
 import { initVstUi } from './vst/ui/index.js';
 import { initShell } from './vst/ui/shell.js';
 import { initMixer } from './mixer/index.js';
-import { initExport } from './record.js';
+import { initExport, exporting } from './record.js';
 import { getCM } from '@replit/codemirror-vim';
 
 const $ = (id) => document.getElementById(id);
@@ -194,6 +194,7 @@ editor = createEditor({
   },
   onUpdateState: (s) => {
     if (!!s.started === started) return;
+    if (s.started && exporting()) return void editor.stop(); // no playback while exporting (record.js)
     started = !!s.started;
     if (started) stopExample(); // one thing plays at a time
     viz?.setPlaying(started);
@@ -239,7 +240,8 @@ const HOT_DELAY = 450;
 let hotTimer = null;
 let hotRun = Promise.resolve();
 const refreshPattern = () => {
-  hotRun = hotRun.then(() => softEvaluate(editor)).catch(showError);
+  // an evaluate would change the rack and routes under a running export
+  hotRun = hotRun.then(() => exporting() || softEvaluate(editor)).catch(showError);
   return hotRun;
 };
 onDocChange(editor, () => {

@@ -12,6 +12,7 @@ import { tags as t } from '@lezer/highlight';
 import gm from '@strudel/soundfonts/gm.mjs';
 import { installCapture } from './vst/engine/capture.js';
 import { installRuntime, wrapTranspiler, wrapOutput, beforeEval as vstBeforeEval, editPattern as vstEditPattern, panic as vstPanic } from './vst/runtime.js';
+import { exporting } from './record.js';
 
 // rack(), vst(), .fx(), .set() and synth entries (src/vst/runtime.js)
 const jellyTranspiler = wrapTranspiler(transpiler);
@@ -189,9 +190,11 @@ export function createEditor({ root, initialCode, onUpdateState, onEvalError, on
     return create.call(EditorState, config);
   };
   let editor;
+  const live = wrapOutput(webaudioOutput);
   try {
     editor = new StrudelMirror({
-    defaultOutput: wrapOutput(webaudioOutput),
+    // the scheduler's first tick can come before an export has had playback stopped again
+    defaultOutput: (...args) => (exporting() ? undefined : live(...args)),
     getTime: () => getAudioContext().currentTime,
     transpiler: jellyTranspiler,
     beforeEval: vstBeforeEval,
@@ -331,6 +334,7 @@ export function listSounds() {
 }
 
 export async function preview(name, type) {
+  if (exporting()) return;
   const ac = getAudioContext();
   if (ac.state !== 'running') await ac.resume();
   const isSample = type === 'sample';
@@ -360,6 +364,7 @@ function pointAtSketch(editor) {
 }
 const tellExample = (err) => exListeners.forEach((fn) => fn(exPlaying, err));
 export async function playExample(editor, code) {
+  if (exporting()) return false;
   if (!exRepl) {
     mainTrigger = getTriggerFunc();
     exRepl = repl({

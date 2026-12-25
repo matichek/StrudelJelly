@@ -625,6 +625,7 @@ const push = (e) => {
   pending.push(e);
 };
 export function panic() {
+  if (collected) return; // a stop during an export is about live playback, not the file
   push(['', 'panic', 0, 0, 0]);
 }
 

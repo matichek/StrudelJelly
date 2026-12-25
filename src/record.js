@@ -47,6 +47,14 @@ function encodeWav(l, r, rate) {
 const STEP = 1; // seconds of audio rendered between scheduling passes
 const LEAD = 0.5; // haps are scheduled at least this far ahead of the render
 
+// While an export runs, nothing else may play: its sounds would end up in the file (superdough and the engine's event
+// queue are shared). Playback, previews and doc examples check this.
+let active = 0;
+export const exporting = () => active > 0;
+// The offline render holding superdough's context. A cancelled one keeps it until it has run out, so the next export
+// waits for it: swapping contexts on top of each other would leave the app on the offline one.
+let rendering = null;
+
 // superdough's sounds for `haps`, offline. Returns one { index, l, r } per stream in `streams`, `frames` long, or
 // null when cancelled. Events for plugins land in `events`.
 async function renderSounds({ haps, from, cps, frames, rate, streams, events, onProgress, cancelled }) {
@@ -208,7 +216,10 @@ export function initExport({ container, editor, jelly, store, isLoaded, isPlayin
     progress(0);
     say('Preparing…');
     const t0 = performance.now();
+    active++;
     try {
+      await rendering?.catch(() => {});
+      if (cancelled()) return;
       if (isPlaying()) stop();
       const pattern = await evaluate();
       if (!pattern) throw new Error('the code has an error');
@@ -227,10 +238,11 @@ export function initExport({ container, editor, jelly, store, isLoaded, isPlayin
 
       say('Rendering sounds…');
       const events = [];
-      const parts = await renderSounds({
+      rendering = renderSounds({
         haps, from, cps, frames, rate, streams, events, cancelled,
         onProgress: (p) => !cancelled() && progress(p * (host ? 0.5 : 1)),
       });
+      const parts = await rendering;
       if (!parts || cancelled()) return;
 
       if (host && (events.length > 0 || streams.length > 1)) {
@@ -259,6 +271,7 @@ export function initExport({ container, editor, jelly, store, isLoaded, isPlayin
       const msg = cleanError(e);
       if (!cancelled()) say(/cancelled/.test(msg) ? 'Cancelled.' : `Export failed: ${msg}`, !/cancelled/.test(msg));
     } finally {
+      active--;
       if (run === me) {
         run = null;
         render();

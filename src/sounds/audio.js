@@ -1,4 +1,5 @@
 import { getAudioContext, superdough, soundMap, getCachedBuffer } from '@strudel/webaudio';
+import { exporting } from '../record.js';
 
 // Auditioning helpers for the sound browser. strudel.js stays untouched.
 const ready = new Set(); // "name:n" of sounds already downloaded this session
@@ -29,6 +30,7 @@ export function fmtLen(sec) {
 
 // samples play variation n; everything else plays a short c3 note
 export async function audition(name, { n = 0, type = 'synth' } = {}) {
+  if (exporting()) return;
   const mine = ++token;
   const ac = getAudioContext();
   if (ac.state !== 'running') await ac.resume();
