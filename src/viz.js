@@ -24,7 +24,7 @@ const VARS = [...BLOCK_COLORS, '--j-ink', '--j-edge', '--j-ground', '--j-panel',
 const LABEL_RE = /^\s*([A-Za-z_$][\w$]*)\s*:(?!:)/; // `$:`, `bass:`, `_$:` ...
 
 // lane key of a note: a midi number for pitched notes, '_' + sound name otherwise
-function laneOf(value) {
+export function laneOf(value) {
   if (value === null || typeof value !== 'object') return typeof value === 'number' ? value : '_' + value;
   const { note, n, freq, s } = value;
   if (freq) return freqToMidi(freq);

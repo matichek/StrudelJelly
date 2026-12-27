@@ -3,6 +3,7 @@ import { createEditor, allBuiltinUrls, onDocChange, onSelectionChange, cursorPos
 import { createSketches } from './sketches.js';
 import { createViz, ZOOM_LEVELS, ROW_ZOOM_LEVELS } from './viz.js';
 import { createTimeline } from './timeline.js';
+import { initVisuals } from './visuals/index.js';
 import { initSounds } from './sounds/index.js';
 import { initDocs } from './docs/index.js';
 import { initVstUi } from './vst/ui/index.js';
@@ -63,6 +64,7 @@ const mq = matchMedia('(prefers-color-scheme: dark)');
 let editor;
 let viz;
 let timeline;
+let visuals;
 const isDark = () => {
   const pref = store.get('jelly-theme', 'system');
   return pref === 'dark' || (pref === 'system' && mq.matches);
@@ -74,6 +76,7 @@ function applyTheme() {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   editor?.reconfigureExtension('theme', dark ? 'jellyDark' : 'jellyLight');
   viz?.refreshColors();
+  visuals?.refreshColors();
   jelly?.setTitlebar(dark ? '#12160F' : '#E3F5D6', dark ? '#F4F7E8' : '#3E3A25');
 }
 mq.addEventListener('change', applyTheme);
@@ -203,6 +206,7 @@ editor = createEditor({
     const src = viz?.setSource(code);
     if (src && editor.code === code) setPatternMarks(editor, src.labelled && src.blocks.length > 1 ? src.blocks : []);
     try { viz?.redraw(); } catch (e) { console.warn('viz', e); }
+    visuals?.setSource(code);
     renderTransport();
     renderTempo();
     timeline?.update();
@@ -242,6 +246,10 @@ viz = createViz({
   onFollowChange: (following) => ($('viz-follow').hidden = following),
 });
 $('viz-follow').addEventListener('click', () => viz.follow());
+visuals = initVisuals({
+  container: $('pane-visuals'), scheduler: () => editor.repl.scheduler, isPlaying: () => started,
+  onPick: (loc, code) => editor.code === code && revealSource(editor, loc.start),
+});
 timeline = createTimeline({
   el: $('timeline'), scheduler: () => editor.repl.scheduler, code: () => editor.code, isPlaying: () => started,
   // after a jump the roll goes back to the playhead
@@ -428,6 +436,7 @@ const sketches = createSketches({
     clearTimeout(hotTimer);
     if (started || paused) editor.stop();
     timeline.reset();
+    visuals.reset();
     showError(null);
     renderCursor();
     if (loaded) refreshPattern();
@@ -548,6 +557,8 @@ function showPane(name) {
   $('pane-settings').hidden = name !== 'settings';
   $('pane-docs').hidden = name !== 'docs';
   $('pane-export').hidden = name !== 'export';
+  $('pane-visuals').hidden = name !== 'visuals';
+  visuals.setVisible(name === 'visuals');
   if (name === 'export') exporter?.render();
   if (name === 'settings') refreshOffline();
   if (name === 'sketches') sketches.refresh();
@@ -602,6 +613,8 @@ const docs = initDocs({
     { label: 'Show docs', hint: 'F1', run: () => { showPane('docs'); docs.focusSearch(); } },
     { label: 'Show mixer', run: () => showPane('mixer') },
     { label: 'Show settings', run: () => showPane('settings') },
+    { label: 'Show aquarium', run: () => showPane('visuals') },
+    { label: 'Aquarium: fill the window', run: () => { showPane('visuals'); visuals.toggleBig(); } },
     ...(jelly.vst ? [
       { label: 'Rescan plugins', run: () => jelly.vst.rescan() },
       ...mixer.cards().map((c) => ({ label: `Open plugin editor: ${c.name}`, hint: c.chain.map((p) => p.name).join(' > '), run: () => jelly.vst.openEditor(c.name, 0) })),

@@ -37,10 +37,10 @@ setcps(0.5)
 rack({
   lead: vst("Serum 2"),
   verb: vst("Raum"),
-  master: [vst("MEqualizer"), vst("MCompressor")],
+  master: [vst("MCompressor"), vst("Limiter6-x64", { ceiling: -1 })],
 })
 
-$: s("bd*4, hh*8")
+$: s("bd*4, hh*8").fx("master")
 $: note("c3 eb3 g3").s("lead").fx("verb").fx("master")
 ```
 
@@ -85,6 +85,18 @@ Common built-ins: `.gain()`, `.velocity()` / `.vel()`, `.lpf()` / `.cutoff()`, `
 Built-in effects and VST `.fx()` can stack: `.lpf(800).fx("verb")`.
 
 ## Splice samples
+
+**Any time you need a sample of any kind** (drums, vocals, loops, one-shots, FX, foley), you can always search `D:\Ableton - original\Samples\Splice\Samples\packs`.
+
+**Never edit, move, rename or delete anything in that folder.** Copy the files you need first, then process only the copies.
+
+On disk each file sits under `packs\<Pack Name>\<path from the tsv>`. If a tsv path does not resolve, search by filename:
+
+```powershell
+Get-ChildItem "D:\Ableton - original\Samples\Splice\Samples\packs" -Recurse -File -Filter "*name*"
+```
+
+Vocal samples to chop: use the scripts in `Documents\Strudel Jelly\vocals`, see [jelly-vocals](../jelly-vocals/SKILL.md).
 
 Library: `D:\Ableton - original\Samples\Splice\Samples\packs` — 688 packs, 10838 playable files. Pack list: [splice-packs.md](splice-packs.md). Every wav: grep [splice-samples.tsv](splice-samples.tsv).
 
@@ -156,7 +168,7 @@ rack({
   pad:    vst("Helm"),
   bass:   vst("Serum 2", { bypass: false }),
   verb:   [vst("Raum"), "master"],
-  master: [vst("MEqualizer"), vst("MCompressor")],
+  master: [vst("MCompressor"), vst("Limiter6-x64", { ceiling: -1 })],
 })
 ```
 
@@ -240,14 +252,21 @@ pad: [vst("Serum 2"), vst("MEqualizer", {
 })],
 verb: [vst("ValhallaSupermassive_x64"), "master"],
 master: [
-  vst("MCompressor", { threshold: -14, attack: 30, release: 150 }),
+  vst("MCompressor", { threshold: -14, ratio: 2, attack: 30, release: 150 }),
   vst("Limiter6-x64", { ceiling: -1 }),
 ],
 ```
 
+**Master chain (default for every sketch):** `MCompressor` → `Limiter6-x64`, in that order, limiter last. The name is `Limiter6-x64` ("Limiter6-64" is not a plugin name). An optional `MEqualizer` goes before the compressor. Do not use another compressor or limiter on `master` unless the user asks.
+
+- `MCompressor` = gentle glue: `ratio: 2`, `attack: 30`–`40` ms, `release: 150`–`180` ms, `threshold: -14` to `-9` dB. Raise the threshold if it pumps.
+- `Limiter6-x64` = safety ceiling: `ceiling: -1` dB.
+
 Every part must reach `master`: parts on `.fx("verb")` get there through verb's tail; dry synths and each dry drum line need `.fx("master")`. Do not put `.fx("master")` on a whole `stack()` whose lines already have their own `.fx()`.
 
 ## Ducking (kick pushes the rest down)
+
+Future garage is the exception: it pumps with `MCompressor` on `master`, see [jelly-garage](../jelly-garage/SKILL.md).
 
 Jelly's audio engine has no sidechain input. A compressor on `master` is not a substitute: it turns the kick down too. Instead, send everything except drums through a `duck` entry and automate its volume in step with the kick.
 
@@ -335,6 +354,7 @@ Copy and track:
 - [ ] If using Serum, always `vst("Serum 2")` and pick a Serum 2 preset or S1 `.fxp`
 - [ ] If using Splice audio, grep splice-samples.tsv and copy needed wavs into Documents\Strudel Jelly\samples
 - [ ] Write rack + patterns; synths via .s, effects via .fx
+- [ ] `master` = `MCompressor` → `Limiter6-x64`, and every part reaches it
 - [ ] Piano / keys: follow "Human piano" (rolled chords, patterned velocity, 8-bar phrase, late drift)
 - [ ] Built-in colour with Strudel effects where plugins are unnecessary
 - [ ] Keep superdough effect routes ≤ 7

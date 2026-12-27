@@ -1,0 +1,13 @@
+/* Visuals pane (jelly aquarium) */
+.pane-visuals .aq { position: relative; }
+.pane-visuals .aq-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pane-visuals.is-big {
+  position: fixed;
+  z-index: 40;
+  inset: var(--aq-top, 70px) 12px 12px;
+  border: var(--j-frame-w) solid var(--j-frame);
+  border-radius: 18px;
+  background: var(--j-panel);
+  overflow: hidden;
+  -webkit-app-region: no-drag;
+}

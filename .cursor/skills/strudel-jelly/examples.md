@@ -53,7 +53,7 @@ rack({
   lead:   vst("Serum 2"),
   verb:   [vst("Raum"), "master"],
   delay:  [vst("Replika"), "master"],
-  master: [vst("MEqualizer"), vst("MCompressor")],
+  master: [vst("MCompressor"), vst("Limiter6-x64", { ceiling: -1 })],
 })
 
 $: s("bd*4, [~ sd]*2, hh*8").fx("master")
@@ -126,7 +126,7 @@ $: note("c3 e3 g3").s("lead").cc(1, sine.range(0, 1).slow(4))
 
 ```js
 rack({
-  master: [vst("MEqualizer"), vst("MCompressor", { bypass: true })],
+  master: [vst("MCompressor", { bypass: true }), vst("Limiter6-x64", { ceiling: -1 })],
 })
 ```
 
