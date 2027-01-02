@@ -31,6 +31,7 @@
 #pragma once
 #include "Plugin.h"
 #include "Protocol.h"
+#include "RenderPool.h"
 #include "StreamInput.h"
 #include <juce_audio_formats/juce_audio_formats.h>
 #include <array>
@@ -74,9 +75,12 @@ struct PlanNode {
   juce::MidiBuffer midi;
   std::vector<ParamChange> changes;
   int numChanges = 0;
+  std::vector<int> inputs; // nodes that feed this one
+  int64_t quiet = 0;       // samples since anything last went in or came out; long enough and the plugins sleep
 };
 struct Plan {
   std::vector<PlanNode> nodes; // upstream nodes before downstream ones
+  std::unique_ptr<std::atomic<int>[]> waiting; // per node, this block: inputs still rendering, -1 once claimed
   std::vector<int> byCopy;     // copy id -> node index or -1
   std::array<int, proto::kMaxStreams> streamNode {}; // -1: to the speakers
   std::array<int, proto::kMaxStreams> streamDelay {};
@@ -124,7 +128,20 @@ public:
 private:
   void renderChunk(float* const* stereo, int n);
   void dispatch(Plan& plan, int n, double src, double ratio, bool valid);
-  void runNode(Plan& plan, PlanNode& node, int n, float* const* out);
+  void runNode(Plan& plan, PlanNode& node, int n);
+  void runGraph(Plan& plan, int n, float* const* out);
+
+  // one block of the plan: every thread claims nodes whose inputs are done until none are left
+  struct GraphJob : RenderPool::Job {
+    Engine* engine = nullptr;
+    Plan* plan = nullptr;
+    int n = 0;
+    std::atomic<int> left { 0 };
+    std::atomic<uint32_t> finished { 0 };
+    void work() override;
+  };
+  GraphJob graphJob;
+  RenderPool pool;
 
   std::array<std::unique_ptr<StreamInput>, proto::kMaxStreams> streams;
   std::array<StereoDelay, proto::kMaxStreams> delays;

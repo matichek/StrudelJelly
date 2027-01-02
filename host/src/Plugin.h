@@ -31,6 +31,7 @@ public:
   int latency() const { return lat.load(std::memory_order_relaxed); }
 
   std::atomic<bool> crashed { false };
+  std::atomic<bool> editorOpen { false }; // set by Rack while a window shows it
   std::atomic<int> debugCrash { 0 }; // tests: 1 = fault inside the guard, 2 = fault outside it (kills the host)
 
   // set by Rack; may be called from any thread

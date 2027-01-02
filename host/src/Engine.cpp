@@ -38,6 +38,10 @@ Engine::Engine() {
 void Engine::prepare(double sampleRate, int) {
   rate = sampleRate;
   for (auto& s : streams) s->prepare(sampleRate);
+  // JELLY_RENDER_THREADS=0 renders everything on the audio thread, as a way to rule the workers out
+  const auto forced = juce::SystemStats::getEnvironmentVariable("JELLY_RENDER_THREADS", {});
+  pool.start(forced.isNotEmpty() ? juce::jlimit(0, 16, forced.getIntValue())
+                                 : juce::jlimit(0, 5, juce::SystemStats::getNumPhysicalCpus() - 1));
 }
 
 void Engine::setStreamLatencyMs(double ms) {
@@ -66,6 +70,7 @@ void Engine::render(float* const* out, int numOut, int n) {
   for (int c = 0; c < numOut; ++c)
     if (out[c] != nullptr) std::memset(out[c], 0, sizeof(float) * (size_t) n);
   if (numOut < 1 || out[0] == nullptr) return;
+  juce::ScopedNoDenormals noDenormals;
   const juce::ScopedTryLock drive(driveLock); // an export is rendering: silence
   if (!drive.isLocked()) return;
   float* stereo[2] = { out[0], numOut > 1 && out[1] != nullptr ? out[1] : out[0] };
@@ -103,6 +108,7 @@ void Engine::resetGraph(Plan& p) {
     node.in.clear();
     node.midi.clear();
     node.numChanges = 0;
+    node.quiet = 0;
     if (node.synth) {
       node.midi.addEvent(juce::MidiMessage::allNotesOff(1), 0);
       node.midi.addEvent(juce::MidiMessage::allSoundOff(1), 0);
@@ -229,15 +235,28 @@ static void storeMax(std::atomic<float>& a, float v) {
   while (v > cur && !a.compare_exchange_weak(cur, v, std::memory_order_relaxed)) {}
 }
 
-void Engine::runNode(Plan& p, PlanNode& node, int n, float* const* out) {
+static constexpr float kSilent = 1.0e-6f; // -120 dBFS
+static constexpr double kSleepAfter = 8.0; // seconds of silence in and out: longer than any echo's gap
+
+void Engine::runNode(Plan& p, PlanNode& node, int n) {
   auto& buf = node.in;
+  for (const int from : node.inputs) {
+    auto& src = p.nodes[(size_t) from].in;
+    buf.addFrom(0, 0, src, 0, 0, n);
+    buf.addFrom(1, 0, src, 1, 0, n);
+  }
+  // an open editor keeps the node awake: its on-screen keyboard plays without any MIDI from here
+  bool fed = !node.midi.isEmpty() || buf.getMagnitude(0, n) > kSilent;
+  for (auto& ps : node.slots) fed = fed || (ps.inst != nullptr && ps.inst->editorOpen.load(std::memory_order_relaxed));
+  const bool asleep = !fed && (double) node.quiet >= rate * kSleepAfter;
+  if (asleep) buf.clear(0, n);
   for (size_t s = 0; s < node.slots.size(); ++s) {
     auto& ps = node.slots[s];
     if (ps.inst == nullptr) {
       if (s == 0 && node.synth) buf.clear(0, n);
       continue;
     }
-    if (ps.bypass) {
+    if (ps.bypass || asleep) {
       // still take the parameter changes, so the plugin is where the pattern says when it comes back
       for (int i = 0; i < node.numChanges; ++i) {
         auto& c = node.changes[(size_t) i];
@@ -253,6 +272,7 @@ void Engine::runNode(Plan& p, PlanNode& node, int n, float* const* out) {
   node.midi.clear();
   node.numChanges = 0;
   const float pl = buf.getMagnitude(0, 0, n), pr = buf.getMagnitude(1, 0, n);
+  node.quiet = fed || pl > kSilent || pr > kSilent ? 0 : node.quiet + n;
   if (node.peak) {
     storeMax(node.peak[0], pl);
     storeMax(node.peak[1], pr);
@@ -264,15 +284,47 @@ void Engine::runNode(Plan& p, PlanNode& node, int n, float* const* out) {
     for (int i = 0; i < n; ++i, w = (w + 1) & (PlanNode::kWave - 1)) node.wave[w] = 0.5f * (l[i] + r[i]);
     node.wavePos->store(w, std::memory_order_release);
   }
-  if (node.next >= 0) {
-    auto& dst = p.nodes[(size_t) node.next].in;
-    dst.addFrom(0, 0, buf, 0, 0, n);
-    dst.addFrom(1, 0, buf, 1, 0, n);
-  } else {
-    juce::FloatVectorOperations::add(out[0], buf.getReadPointer(0), n);
-    if (out[1] != out[0]) juce::FloatVectorOperations::add(out[1], buf.getReadPointer(1), n);
+}
+
+void Engine::GraphJob::work() {
+  auto& p = *plan;
+  const int count = (int) p.nodes.size();
+  for (;;) {
+    const uint32_t seen = finished.load();
+    if (left.load() == 0) return;
+    bool ran = false;
+    for (int i = 0; i < count; ++i) {
+      int ready = 0;
+      if (!p.waiting[(size_t) i].compare_exchange_strong(ready, -1)) continue;
+      auto& node = p.nodes[(size_t) i];
+      engine->runNode(p, node, n);
+      if (node.next >= 0) p.waiting[(size_t) node.next].fetch_sub(1);
+      left.fetch_sub(1);
+      finished.fetch_add(1);
+      finished.notify_all();
+      ran = true;
+    }
+    if (!ran) finished.wait(seen); // everything left is running or waits on something that is
   }
-  buf.clear(0, n);
+}
+
+void Engine::runGraph(Plan& p, int n, float* const* out) {
+  const int count = (int) p.nodes.size();
+  if (count == 0) return;
+  for (int i = 0; i < count; ++i) p.waiting[(size_t) i].store((int) p.nodes[(size_t) i].inputs.size());
+  graphJob.engine = this;
+  graphJob.plan = &p;
+  graphJob.n = n;
+  graphJob.left.store(count);
+  pool.run(graphJob);
+  // mixed here, in plan order, so the result does not depend on which chain finished first
+  for (auto& node : p.nodes) {
+    if (node.next < 0) {
+      juce::FloatVectorOperations::add(out[0], node.in.getReadPointer(0), n);
+      if (out[1] != out[0]) juce::FloatVectorOperations::add(out[1], node.in.getReadPointer(1), n);
+    }
+  }
+  for (auto& node : p.nodes) node.in.clear(0, n);
 }
 
 void Engine::debugRecord(int frames) {
@@ -327,7 +379,7 @@ void Engine::renderChunk(float* const* out, int n) {
       const bool r = recOn.load(std::memory_order_relaxed);
       std::vector<float> before;
       if (r) before.assign(out[0], out[0] + n); // debug only: allocation is fine here
-      for (auto& node : p->nodes) runNode(*p, node, n, out);
+      runGraph(*p, n, out);
       if (r)
         for (int k = 0; k < n && recPos + k < (int) rec[1].size(); ++k) rec[1][(size_t) (recPos + k)] += out[0][k] - before[(size_t) k];
     }

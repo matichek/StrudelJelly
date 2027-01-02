@@ -24,7 +24,9 @@ public:
     centreWithSize(getWidth(), getHeight());
     setVisible(true);
     toFront(true);
+    inst->editorOpen.store(true);
   }
+  ~EditorWindow() override { inst->editorOpen.store(false); }
   void closeButtonPressed() override { if (onClose) onClose(this); }
   Inst* inst;
 
@@ -461,6 +463,9 @@ void Rack::rebuild() {
     pn.changes.resize(1024);
     plan->byCopy[(size_t) n.c->id] = (int) k;
   }
+  for (size_t k = 0; k < plan->nodes.size(); ++k)
+    if (const int next = plan->nodes[k].next; next >= 0) plan->nodes[(size_t) next].inputs.push_back((int) k);
+  plan->waiting = std::make_unique<std::atomic<int>[]>(plan->nodes.size());
   plan->streamNode.fill(-1);
   plan->streamDelay.fill(0);
   for (auto& [i, key] : streams)
